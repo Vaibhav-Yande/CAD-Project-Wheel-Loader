@@ -1,10 +1,6 @@
 # CAD-Project-Wheel-Loader
 Complete 3D CAD design and mechanical assembly of a Wheel Loader developed in SolidWorks, featuring 15 custom parts, hydraulic linkage mechanisms, and a wheel sub-assembly.
 
-# CAD-Project-Wheel-Loader
-
-## Wheel Loader CAD Design
-
 ### Project Overview
 This repository contains the complete CAD design of a **Wheel Loader** developed using **SolidWorks**. The project focuses on heavy machinery mechanism design, 3D CAD part modeling, multi-level assembly creation, and understanding the mechanical structure and kinematics of an articulated construction loader.
 
@@ -84,11 +80,6 @@ The repository includes:
 - Steering articulation cylinder integration
 - Photorealistic rendering using SolidWorks Visualize / KeyShot
 - Export to neutral CAD formats (`.STEP` / `.IGES`) and URDF for simulation platforms
-
----
-
-### Reference
-- Design modeled following the [SolidWorks Wheel Loader Tutorial](https://www.youtube.com/watch?v=hLG_B7YGvZ8)
 
 ---
 
