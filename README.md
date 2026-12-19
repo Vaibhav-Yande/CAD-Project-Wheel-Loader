@@ -53,7 +53,6 @@ The repository includes:
 - SolidWorks Part Files (`.SLDPRT`)
 - SolidWorks Sub-Assembly & Final Assembly Files (`.SLDASM`)
 - CAD Images and Rendered Views
-- 2D Engineering Drawings
 
 ---
 
