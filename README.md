@@ -6,6 +6,11 @@ This repository contains the complete CAD design of a **Wheel Loader** developed
 
 The wheel loader consists of 15 custom-modeled mechanical components, a dedicated wheel-and-axle sub-assembly, and a fully mated top-level assembly. The design demonstrates concepts of hydraulic cylinder actuation, four-bar bucket linkage kinematics, drivetrain components, and heavy-duty structural integration.
 
+## Demo Video
+
+This short demo showcases the complete **Wheel Loader** 3D CAD assembly created in **SolidWorks**, including a 360° walkthrough of the 15 modeled components, the wheel-and-axle sub-assembly, hydraulic cylinder actuation, and the articulated boom/bucket linkage motion.
+
+* **Watch the Demo:** [https://lnkd.in/p/dyfTuFbY]
 ---
 
 ### Features
